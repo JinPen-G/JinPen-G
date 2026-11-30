@@ -22,6 +22,14 @@
 - **Focus**: TypeScript · NestJS · React 19 · Next.js · Prisma · MySQL · AI Native Runtime · MCP
 - **Collaborate / 交流与合作**: Open-source Core co-building, private deployment consulting, or architecture discussion — reach me via [**122083059@qq.com**](mailto:122083059@qq.com), [**X (@_JinPen)**](https://x.com/_JinPen), [**GitHub Discussions**](https://github.com/JinPen-G/Zelo/discussions), or [**GitHub Issues**](https://github.com/JinPen-G/Zelo/issues/new).
 
+### Build or contribute with Zelo
+
+Building a B2B SaaS in TypeScript? Zelo provides tenant authentication, organizational RBAC, subscriptions, and a shared React admin shell. Add your domain as an independent business Core. AI Native and MCP are optional.
+
+- [Read the source and run the zero-Core platform](https://github.com/JinPen-G/Zelo#quick-start) with Node.js and a dedicated MySQL database.
+- [Explore the Example Tickets Core](https://github.com/JinPen-G/Zelo/tree/main/apps/example-tickets-admin) to see how domain pages join the shared admin shell.
+- [Pick a good first issue](https://github.com/JinPen-G/Zelo/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22). Small documentation contributions and English questions are welcome.
+
 ---
 
 ### Featured Projects / 核心项目

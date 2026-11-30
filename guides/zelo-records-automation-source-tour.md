@@ -13,7 +13,7 @@ The API host composes the Records implementation and the platform automation run
 The Records repository saves the operation receipt and invokes its audit participant. The adapter reads that receipt through the same transaction before appending the event. These call sites show where a developer can inspect the business write and the event handoff together. [Host assembly](https://github.com/JinPen-G/Zelo/blob/5c0aec88d7cf451d54ca19dcb189b86cc434a9ce/packages/example-records-core/host/api/src/assembly.ts#L42-L53) · [Receipt persistence and transaction](https://github.com/JinPen-G/Zelo/blob/5c0aec88d7cf451d54ca19dcb189b86cc434a9ce/packages/example-records-core/src/mysql.ts#L57-L84).
 
 ```mermaid
-flowchart LR
+flowchart TD
   subgraph TX[Business transaction]
     A[Record and operation receipt] --> B[Platform audit]
     B --> C[Records afterAudit]

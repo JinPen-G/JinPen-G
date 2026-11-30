@@ -30,6 +30,7 @@ Building a B2B SaaS in TypeScript? Zelo provides tenant authentication, organiza
 - [Explore the Example Tickets Core](https://github.com/JinPen-G/Zelo/tree/main/apps/example-tickets-admin) to see how domain pages join the shared admin shell.
 - [Follow the Tickets Core source tour](guides/zelo-tickets-core-source-tour.md) from the manifest and API assembly to React page registration.
 - [Trace a ticket category change](guides/zelo-ticket-category-change-map.md) across the contract, permission, migration, form, and optional approval facts.
+- [Trace a record event into an automation action](guides/zelo-records-automation-source-tour.md), including the shared transaction, declared action and original receipt.
 - [Pick a good first issue](https://github.com/JinPen-G/Zelo/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22). Small documentation contributions and English questions are welcome.
 - [Help write the Records Core English guide](https://github.com/JinPen-G/Zelo/issues/26), a documentation task covering the second Core example and its source map.
 

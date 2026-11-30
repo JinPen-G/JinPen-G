@@ -28,6 +28,7 @@ Building a B2B SaaS in TypeScript? Zelo provides tenant authentication, organiza
 
 - [Read the source and run the zero-Core platform](https://github.com/JinPen-G/Zelo#quick-start) with Node.js and a dedicated MySQL database.
 - [Explore the Example Tickets Core](https://github.com/JinPen-G/Zelo/tree/main/apps/example-tickets-admin) to see how domain pages join the shared admin shell.
+- [Follow the Tickets Core source tour](guides/zelo-tickets-core-source-tour.md) from the manifest and API assembly to React page registration.
 - [Pick a good first issue](https://github.com/JinPen-G/Zelo/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22). Small documentation contributions and English questions are welcome.
 
 ---
